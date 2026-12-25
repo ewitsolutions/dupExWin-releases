@@ -10,7 +10,7 @@ Product page, screenshots and licenses: https://apps.ewitsolutions.com/apps/dupe
 - **Choosing which copy goes**: selection rules by path, name, age or regular expression, for deletion or for protection, whole folders included. Protected files are never selected for deletion.
 - **Work while it scans**: duplicate groups appear while the scan is still running and can be reviewed, selected and deleted before it finishes.
 - **Adapts to the storage**: SSDs, hard disks, removable drives and network shares are detected up front, and the scan strategy is tuned to each.
-- **Right from Explorer**: "Find duplicates with dupExWin" in the context menu of folders and files.
+- **Right from Explorer**: "Open in dupExWin" in the context menu of folders and files.
 - **Long paths**: limited only by Windows (about 32,000 characters), not by the classic 260.
 - 23 languages; light and dark themes.
 
