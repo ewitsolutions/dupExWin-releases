@@ -21,15 +21,30 @@ The current version is the release marked **Latest** under [Releases](https://gi
 ### Requirements
 
 - 64-bit Windows 10 or Windows 11 (x64).
+- Microsoft Visual C++ Redistributable 2015–2022 (x64), already present on most systems. Without it, dupExWin does not start and Windows reports that `VCRUNTIME140.dll` was not found. Download from Microsoft: https://aka.ms/vs/17/release/vc_redist.x64.exe
 - No administrator rights: dupExWin installs for the current user.
 
 ## Installing
+
+### With the setup
 
 Run `dupExWin-<version>-setup.exe`. It installs to `%LOCALAPPDATA%\Programs\dupExWin` and offers the Explorer entry, which can be switched on or off later in the settings. dupExWin is removed under **Settings → Apps** like any other program.
 
 **The setup is not code-signed yet.** Windows SmartScreen may show "Windows protected your PC" when it starts: choose **More info → Run anyway**. Browsers may also flag the download as uncommon; keep it via the download menu. Compare the file with `SHA256SUMS` first if in doubt (see [SECURITY.md](SECURITY.md)). On Windows 11 with **Smart App Control** turned on, unsigned programs cannot be started at all.
 
 Each release also carries `SHA256SUMS`; how to check a download is in [SECURITY.md](SECURITY.md).
+
+### With Chocolatey
+
+dupExWin is also available in the [Chocolatey Community Repository](https://community.chocolatey.org/packages/dupexwin). In a PowerShell run as administrator:
+
+```powershell
+choco install dupexwin
+```
+
+Chocolatey installs the Visual C++ Redistributable along with it and checks the SHA-256 of the setup. `choco upgrade dupexwin` updates, `choco uninstall dupexwin` removes it. dupExWin still installs for the current user, i.e. the account that runs the shell.
+
+## Licenses and support
 
 Licenses for dupExWin are separate from those for dupEx for Linux: a license of one does not unlock the other.
 
